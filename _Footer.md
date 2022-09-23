@@ -1,0 +1,1 @@
+Test wiki footer: this is the content for footer section
